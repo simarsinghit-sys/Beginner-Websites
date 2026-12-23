@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart &amp; Checkout — FreshMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="cart">
+  <div class="promo-bar">
+    Demo Checkout • No real payment required — completed orders are saved in your browser history.
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">🌿</span>FreshMart<span class="accent">.</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="cart.html" class="active">Cart</a>
+      </nav>
+      <form class="nav-search" data-nav-search role="search">
+        <span class="nav-search-icon">🔍</span>
+        <input type="search" placeholder="Add another item..." />
+      </form>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme">
+          <span class="icon-sun">☀</span><span class="icon-moon">☾</span>
+        </button>
+        <a href="about.html#account" class="icon-btn" aria-label="Wishlist">
+          ♡<span class="badge-count empty" data-wish-badge>0</span>
+        </a>
+        <button type="button" class="icon-btn" data-open-cart aria-label="Open cart">
+          🛒<span class="badge-count empty" data-cart-badge>0</span>
+        </button>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Cart &amp; Checkout</p>
+      <h1>Shopping Cart</h1>
+      <p>Adjust quantities, apply promo codes, choose delivery or curbside pickup, and complete your order.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container" id="cartMain"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© <span data-year>2026</span> FreshMart Market</span>
+        <div style="display:flex; gap:18px;">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="deals.html">Deals</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

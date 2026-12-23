@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshMart — Organic Neighborhood Grocery Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <!-- Promo Banner -->
+  <div class="promo-bar">
+    Free 2-hour delivery on orders over $50 • Use code <strong>FRESH10</strong> for 10% off your first basket!
+  </div>
+
+  <!-- Shared Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">🌿</span>
+        FreshMart<span class="accent">.</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+
+      <form class="nav-search" data-nav-search role="search">
+        <span class="nav-search-icon" aria-hidden="true">🔍</span>
+        <input type="search" placeholder="Search apples, oats, eggs..." aria-label="Search groceries" />
+      </form>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme" title="Light / Dark mode">
+          <span class="icon-sun">☀</span>
+          <span class="icon-moon">☾</span>
+        </button>
+        <a href="about.html#account" class="icon-btn" aria-label="Wishlist and account" title="Saved Wishlist">
+          ♡
+          <span class="badge-count empty" data-wish-badge>0</span>
+        </a>
+        <button type="button" class="icon-btn" data-open-cart aria-label="Open cart basket" title="Shopping Basket">
+          🛒
+          <span class="badge-count empty" data-cart-badge>0</span>
+        </button>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Farm-to-Door Grocery Market</p>
+          <h1>Fresh, organic groceries delivered <em>in hours.</em></h1>
+          <p class="hero-desc">
+            Hand-picked seasonal produce, warm artisan sourdough, pasture-raised dairy,
+            and thoughtful pantry staples sourced directly from local growers.
+          </p>
+          <div class="hero-cta">
+            <a href="shop.html" class="btn btn-primary btn-lg">Start Shopping →</a>
+            <a href="deals.html" class="btn btn-outline btn-lg">Weekly Deals</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>20+</strong>
+              <span>Curated Essentials</span>
+            </div>
+            <div>
+              <strong>2 hrs</strong>
+              <span>Express Delivery</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Freshness Promise</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="images/hero-produce.jpg" alt="Woven basket overflowing with fresh organic tomatoes, avocados, leafy greens, citrus, and sourdough" />
+          </div>
+          <div class="float-card">
+            <div class="float-card-icon">🚚</div>
+            <div>
+              <strong>Free Delivery Over $50</strong>
+              <span>Same-day &amp; curbside pickup</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by Category -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Aisle Explorer</p>
+            <h2>Shop by Category</h2>
+          </div>
+          <a href="shop.html" class="btn btn-outline btn-sm">View All Products →</a>
+        </div>
+        <div class="category-grid" id="homeCategories"></div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Customer Favorites</p>
+            <h2>Picked Fresh This Week</h2>
+            <p>Click any product to view nutrition details, origin, and quick-add to your basket.</p>
+          </div>
+          <a href="shop.html" class="btn btn-primary btn-sm">Browse Full Catalog</a>
+        </div>
+        <div class="product-grid" id="featuredProducts"></div>
+      </div>
+    </section>
+
+    <!-- One-Click Meal Bundles -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Smart Shortcuts</p>
+            <h2>One-Click Recipe Kits</h2>
+            <p>Add every ingredient for your next meal or morning routine in a single tap.</p>
+          </div>
+        </div>
+        <div class="bundle-grid" id="homeBundles"></div>
+      </div>
+    </section>
+
+    <!-- Why FreshMart -->
+    <section class="section">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-icon">🌱</div>
+            <h3>Direct From Farms</h3>
+            <p>Harvested less than 48 hours before reaching your kitchen table.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">⚡</div>
+            <h3>2-Hour Delivery</h3>
+            <p>Pick a convenient window or grab free curbside pickup anytime.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">♻️</div>
+            <h3>Zero-Plastic Goal</h3>
+            <p>Delivered in chilled recyclable paper totes and compostable liners.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">💚</div>
+            <h3>Quality Guarantee</h3>
+            <p>Not crisp enough? We refund or replace it on the spot, no hassle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section-sm" style="padding-bottom:72px;">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <p class="eyebrow">Weekly Circular</p>
+            <h2>Get fresh deals &amp; seasonal recipes</h2>
+            <p style="color:var(--text-muted); margin-top:8px;">
+              Subscribe for early Friday sale drops and unlock code <strong>FRESH10</strong>.
+            </p>
+          </div>
+          <div>
+            <form class="newsletter-form" data-newsletter-form>
+              <input type="email" placeholder="you@example.com" required />
+              <button type="submit" class="btn btn-accent">Subscribe</button>
+            </form>
+            <p class="msg" data-newsletter-msg></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:12px;">
+            <span class="brand-mark">🌿</span>FreshMart<span class="accent">.</span>
+          </a>
+          <p style="font-size:0.9rem; color:var(--text-muted); max-width:290px;">
+            Your neighborhood organic market built with pure multi-page HTML, CSS, and vanilla JavaScript.
+          </p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html?category=fruits">Fresh Fruits</a></li>
+            <li><a href="shop.html?category=vegetables">Vegetables</a></li>
+            <li><a href="shop.html?category=dairy">Dairy &amp; Eggs</a></li>
+            <li><a href="shop.html?category=bakery">Artisan Bakery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="deals.html">Weekly Deals</a></li>
+            <li><a href="cart.html">Cart &amp; Checkout</a></li>
+            <li><a href="about.html">Our Story &amp; Hours</a></li>
+            <li><a href="about.html#account">Orders &amp; Wishlist</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit Us</h4>
+          <ul>
+            <li style="color:var(--text-muted); font-size:0.9rem;">810 Meadow Lane, Portland</li>
+            <li style="color:var(--text-muted); font-size:0.9rem;">Daily: 7:00 AM – 9:00 PM</li>
+            <li style="color:var(--text-muted); font-size:0.9rem;">hello@freshmart.local</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> FreshMart Market. Demo storefront — no real payments charged.</span>
+        <span>Built with clean HTML, CSS &amp; JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About, Orders &amp; Store Info — FreshMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="about">
+  <div class="promo-bar">
+    Open daily 7:00 AM – 9:00 PM • Check your ZIP code below for 2-hour delivery availability!
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">🌿</span>FreshMart<span class="accent">.</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html" class="active">About</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <form class="nav-search" data-nav-search role="search">
+        <span class="nav-search-icon">🔍</span>
+        <input type="search" placeholder="Search groceries..." />
+      </form>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme">
+          <span class="icon-sun">☀</span><span class="icon-moon">☾</span>
+        </button>
+        <a href="#account" class="icon-btn" aria-label="Wishlist">
+          ♡<span class="badge-count empty" data-wish-badge>0</span>
+        </a>
+        <button type="button" class="icon-btn" data-open-cart aria-label="Open cart">
+          🛒<span class="badge-count empty" data-cart-badge>0</span>
+        </button>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / About &amp; Account</p>
+      <h1>Rooted in Good Food</h1>
+      <p>Learn about our local growers, check delivery coverage, view your saved wishlist, and track demo orders.</p>
+    </div>
+  </section>
+
+  <!-- Story Split -->
+  <section class="section">
+    <div class="container story-split">
+      <div class="photo-frame">
+        <img src="images/store-aisle.jpg" alt="Modern organic grocery store interior stocked with wooden produce crates and glass jars" />
+      </div>
+      <div>
+        <p class="eyebrow">Since 2019</p>
+        <h2 style="font-size:clamp(1.9rem,3.5vw,2.6rem); margin-bottom:16px;">Partnering with 35+ family farms and neighborhood bakers.</h2>
+        <p style="color:var(--text-muted); margin-bottom:14px;">
+          FreshMart started with a simple idea: everyday groceries should taste like they came straight from a weekend farmers market—without the weekend-only schedule.
+        </p>
+        <p style="color:var(--text-muted); margin-bottom:24px;">
+          Every morning our buyers inspect incoming crates of greens, berries, and dairy, while our in-store bakery pulls golden loaves of sourdough from the deck oven before 7 AM.
+        </p>
+
+        <!-- ZIP Delivery Checker -->
+        <div class="panel" style="padding:20px;">
+          <h3 style="font-family:var(--font-body); font-size:1rem; margin-bottom:8px;">Check 2-Hour Delivery Availability</h3>
+          <form id="zipForm" style="display:flex; gap:8px;">
+            <input id="zipInput" type="text" maxlength="5" placeholder="Enter ZIP (try 97205)" style="flex:1; padding:10px 14px; border-radius:999px; border:1.5px solid var(--border); background:var(--bg);" />
+            <button type="submit" class="btn btn-primary btn-sm">Check</button>
+          </form>
+          <p class="msg" id="zipMsg"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Account: Wishlist & Order History Tabs -->
+  <section class="section section-alt" id="account">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Saved in Your Browser</p>
+          <h2>Wishlist &amp; Order History</h2>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="tabWishlist">♥ Saved Wishlist</button>
+        <button type="button" class="tab-btn" data-tab="tabOrders">📦 Order History</button>
+      </div>
+
+      <div id="tabWishlist" class="tab-panel active">
+        <div class="product-grid" id="wishlistGrid"></div>
+      </div>
+
+      <div id="tabOrders" class="tab-panel">
+        <div class="panel" id="ordersList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="section">
+    <div class="container story-split">
+      <div>
+        <p class="eyebrow">Get in Touch</p>
+        <h2 style="font-size:clamp(1.8rem,3.2vw,2.4rem); margin-bottom:14px;">Questions or special requests?</h2>
+        <p style="color:var(--text-muted); margin-bottom:20px;">
+          Looking for a hard-to-find ingredient or catering produce boxes? Drop our team a note and we'll get right back to you.
+        </p>
+        <ul style="list-style:none; display:grid; gap:10px; font-size:0.95rem;">
+          <li>📍 <strong>Address:</strong> 810 Meadow Lane, Portland, OR 97205</li>
+          <li>🕒 <strong>Hours:</strong> Daily, 7:00 AM – 9:00 PM</li>
+          <li>📞 <strong>Phone:</strong> (503) 555-0148</li>
+          <li>✉️ <strong>Email:</strong> hello@freshmart.local</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <form id="contactForm" class="form-grid" novalidate>
+          <div class="form-field">
+            <label for="ctName">Name *</label>
+            <input id="ctName" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-field">
+            <label for="ctEmail">Email *</label>
+            <input id="ctEmail" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-field full">
+            <label for="ctMessage">Message *</label>
+            <textarea id="ctMessage" rows="4" placeholder="How can we help?" required></textarea>
+          </div>
+          <div class="form-field full">
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <p class="msg" id="contactMsg"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© <span data-year>2026</span> FreshMart Market</span>
+        <div style="display:flex; gap:18px;">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="deals.html">Deals</a>
+          <a href="cart.html">Cart</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
